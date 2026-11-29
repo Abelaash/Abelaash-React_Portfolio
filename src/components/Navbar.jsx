@@ -9,12 +9,12 @@ const Navbar = () => {
 
   const handleClick = () => setNav(!nav);
 
-  // Oslo time, updates every 15 seconds
+  // Toronto time (Brampton, ON), updates every 15 seconds
   useEffect(() => {
     const tick = () =>
       setClock(
         new Date().toLocaleTimeString("en-GB", {
-          timeZone: "Europe/Oslo",
+          timeZone: "America/Toronto",
           hour: "2-digit",
           minute: "2-digit",
           hour12: false,
@@ -70,7 +70,7 @@ const Navbar = () => {
 
         {/* CLOCK */}
         <div className="hidden text-[13px] tracking-[0.05em] tabular-nums opacity-70 md:block">
-          {clock} — Oslo, NO
+          {clock} — Brampton, ON
         </div>
 
         {/* HAMBURGER ICON */}
@@ -101,7 +101,7 @@ const Navbar = () => {
           </li>
         ))}
         <li className="mt-6 text-[13px] tracking-[0.05em] text-[#9a958a]">
-          {clock} — Oslo, NO
+          {clock} — Brampton, ON
         </li>
       </ul>
 

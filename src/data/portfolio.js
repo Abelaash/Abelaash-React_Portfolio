@@ -84,7 +84,9 @@ export const workCategories = [
 
 export const experience = [
   { y: "2025", role: "Digital Marketing Associate", co: "STOP Marketing Agency", desc: "Plan and run digital campaigns across social, email and web; collaborate with design & dev to ship integrated, results-driven work.", tag: "Present" },
-  { y: "2025", role: "Co-Founder / Web Developer", co: "Poply Inc.", desc: "Built & maintained 5+ WordPress sites, lifting client site speed ~35% and cutting downtime under 1% annually.", tag: "Present" },
+  { y: "2025", role: "Head of Web & AI", co: "Cicero Park Enterprises", desc: "Build and run websites, integrations and AI/automation workflows in WordPress, React and Python to grow visibility, conversion and revenue.", tag: "Present" },
+  { y: "2025", role: "Web & AI Systems Lead", co: "Eggless Cake Shop Mayfield", desc: "Lead digital marketing across SEO, site optimization, Google and Meta Ads, online ordering platforms and marketing automation.", tag: "Present" },
+  { y: "2025", role: "Co-Founder / Web Developer", co: "Poply Inc.", desc: "Built & maintained 5+ WordPress sites, lifting client site speed ~35% and cutting downtime under 1% annually.", tag: "2025–26" },
   { y: "2023", role: "Junior Software Engineer Intern", co: "Tech Mahindra", desc: "Integrated REST APIs and configured PEGA case types, cutting manual data entry 40% and resolution steps 15–20%.", tag: "Internship" },
   { y: "2022", role: "Full-Stack Developer Intern", co: "A R Luxury Management", desc: "Built FLXPAY with React/Next.js and designed full UI/UX in Figma, increasing site traffic 10%.", tag: "Internship" },
   { y: "2021", role: "Software Developer Intern", co: "Central Etobicoke Youth Agency", desc: "Shipped web & mobile apps in React / React Native on AWS at 99.9% uptime, boosting engagement 20%+.", tag: "Internship" },

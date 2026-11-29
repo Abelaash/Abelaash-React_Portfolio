@@ -54,7 +54,7 @@ export const work = [
   // ── Print / brand design ──
   { n: "13", t: "Kaboom Wings — Menu", y: "'26", cat: "Canva", desc: "Trifold and dine-in menus built on a comic pop-art brand system.", tags: ["Canva", "Print", "Menu"], img: KaboomWings, link: "/pdf/KaboomWingsMenu.pdf", status: "live" },
   { n: "14", t: "Mystique Resto — Menu", y: "'24", cat: "Canva", desc: "Print menu for a premium restaurant & lounge.", tags: ["Canva", "Print", "Menu"], img: mystiqueresto, link: "/pdf/MystiqueMenu.pdf", status: "live" },
-  { n: "15", t: "Mystique Resto — Instagram Content", y: "'24", cat: "Canva", desc: "Instagram stories for a Milton, ON restaurant & lounge: cocktail features, a Valentine's mocktail promotion and seasonal posts.", tags: ["Canva", "Instagram Stories", "Promo"], img: mystiqueSocial, link: "/pdf/MystiqueSocial.pdf", status: "live" },
+  { n: "15", t: "Mystique Resto — Instagram Content", y: "'24", cat: "Canva", desc: "Instagram stories for a Milton, ON restaurant & lounge: cocktail features, a Valentine's mocktail promotion and seasonal posts.", tags: ["Canva", "Instagram Stories", "Promo"], img: mystiqueSocial, link: null, route: "/work/mystique-instagram", status: "live" },
 
   // ── Shipped client work ──
   { n: "16", t: "STOP Marketing", y: "'25", cat: "WordPress", desc: "Agency website — current employer.", tags: ["WordPress", "Agency"], img: StopMarketing, link: "https://stopmarketing.ag/", status: "live" },

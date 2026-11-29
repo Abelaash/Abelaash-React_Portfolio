@@ -21,3 +21,9 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Raw Canva exports — kept locally, web-sized copies live in src/assets/mystique-social/
+/src/assets/DRINKS STORY/
+/src/assets/OUR BEST SELLER.png
+/src/assets/Green and Beige Minimalist Eid Mubarak Instagram Story.png
+/src/assets/Vid 6.mp4

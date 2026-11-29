@@ -279,4 +279,11 @@ body{background:var(--bg);color:var(--paper);font-family:'Space Grotesk',sans-se
 .detail .case-table th{text-align:left;font-weight:500;color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
 .detail .case-table td{padding:12px 12px 12px 0;border-bottom:1px solid var(--line);color:var(--paper);vertical-align:top;line-height:1.5}
 .detail .case-table td:first-child{color:var(--accent);font-weight:600}
+
+/* ── Social content gallery (MystiqueSocial.jsx) ─────────────────── */
+.detail .story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:start}
+.detail .story{margin:0}
+.detail .story img,.detail .story video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:14px;background:#000}
+.detail .story figcaption{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+@media (max-width:640px){.detail .story-grid{grid-template-columns:repeat(2,1fr);gap:14px}}
 @media (max-width:640px){.detail{padding:120px 20px 64px}}

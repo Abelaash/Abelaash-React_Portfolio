@@ -68,7 +68,7 @@ const Work = () => {
         {groups ? (
           groups.map((g) => (
             <div key={g.s} className="work-sub">
-              <h3 className="work-sub-head">{g.s}<span>{String(g.items.length).padStart(2, "0")}</span></h3>
+              <h3 className="work-sub-head">{g.s}<span>{g.items.map((p) => p.y).sort().pop()}</span></h3>
               <motion.div layout className="work-grid">
                 {g.items.map((p) => <ProjectCard key={p.n} p={p} />)}
               </motion.div>

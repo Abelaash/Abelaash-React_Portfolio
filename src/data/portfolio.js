@@ -47,10 +47,11 @@ export const work = [
   { n: "09", t: "AI Ad Copy Localizer (EN → NO)", y: "'26", cat: "AI Automation", desc: "Adapts English ad copy into natural Norwegian for local campaigns.", tags: ["Make.com", "AI", "Paid Media"], img: automations["ad-localizer"].img, link: null, route: "/automation/ad-localizer", status: "live" },
   { n: "10", t: "AI Content Repurposing Engine", y: "'26", cat: "AI Automation", desc: "Takes new posts from an RSS feed and repurposes them into ready-to-use social content.", tags: ["Make.com", "AI", "Content"], img: automations["content-repurposing"].img, link: null, route: "/automation/content-repurposing", status: "live" },
 
-  // ── Paid media — real work, case studies in progress ──
-  { n: "11", t: "Laser Spot", y: "'26", cat: "Marketing", desc: "Search & Performance Max campaign build for a local clinic.", tags: ["Google Ads", "Search", "PMax"], img: null, link: null, status: "soon", eta: "Early 2027" },
-  { n: "12", t: "Eggless Cake Shop", y: "'26", cat: "Marketing", desc: "Full-funnel creative testing & retargeting for a specialty bakery.", tags: ["Meta Ads", "Creative", "Retargeting"], img: null, link: null, status: "soon", eta: "Early 2027" },
-  { n: "13", t: "Email Marketing", y: "'26", cat: "Marketing", desc: "Email campaigns and automated flows — case study in progress.", tags: ["Email", "Automation", "Campaigns"], img: null, link: null, status: "soon", eta: "Early 2027" },
+  // ── Marketing — real work, case studies in progress. `sub` groups cards
+  //    under subheadings when the Marketing filter is active (SUB_ORDER). ──
+  { n: "11", t: "Laser Spot", y: "'26", cat: "Marketing", sub: "Paid Ads", desc: "Search & Performance Max campaign build for a local clinic.", tags: ["Google Ads", "Search", "PMax"], img: null, link: null, status: "soon", eta: "Early 2027" },
+  { n: "12", t: "Eggless Cake Shop", y: "'26", cat: "Marketing", sub: "Paid Ads", desc: "Full-funnel creative testing & retargeting for a specialty bakery.", tags: ["Meta Ads", "Creative", "Retargeting"], img: null, link: null, status: "soon", eta: "Early 2027" },
+  { n: "13", t: "Mystique Resto & Lounge", y: "'26", cat: "Marketing", sub: "Email Marketing", desc: "Email campaigns and automated flows for a premium restaurant & lounge.", tags: ["Email", "Automation", "Campaigns"], img: null, link: null, status: "soon", eta: "Early 2027" },
 
   // ── Print / brand design ──
   { n: "14", t: "Kaboom Wings — Menu", y: "'26", cat: "Canva", desc: "Trifold and dine-in menus built on a comic pop-art brand system.", tags: ["Canva", "Print", "Menu"], img: KaboomWings, link: "/pdf/KaboomWingsMenu.pdf", status: "live" },
@@ -80,6 +81,9 @@ export const work = [
 
 // Derived so a pill can never outlive its projects.
 const CATEGORY_ORDER = ["AI Automation", "Marketing", "Canva", "WordPress", "Dev", "Figma", "Webflow"];
+// Subsection order inside a category (cards with `sub`).
+export const SUB_ORDER = ["Paid Ads", "Email Marketing"];
+
 export const workCategories = [
   "All",
   ...CATEGORY_ORDER.filter((c) => work.some((w) => w.cat === c)),

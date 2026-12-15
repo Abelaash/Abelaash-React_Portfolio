@@ -95,6 +95,9 @@ body{background:var(--bg);color:var(--paper);font-family:'Space Grotesk',sans-se
 .filter.active{background:var(--accent);border-color:var(--accent);color:#fff}
 .work-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 @media(max-width:760px){.work-grid{grid-template-columns:1fr}}
+.work-sub+.work-sub{margin-top:72px}
+.work-sub-head{display:flex;justify-content:space-between;align-items:baseline;font-family:'Instrument Serif';font-weight:400;font-size:clamp(28px,4vw,40px);padding-bottom:16px;margin-bottom:28px;border-bottom:1px solid var(--line)}
+.work-sub-head span{font-family:inherit;font-size:16px;color:var(--accent)}
 .proj{position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#121210;transition:border-color .3s;display:block;text-decoration:none;color:inherit}
 .proj:hover{border-color:rgba(244,241,234,.35)}
 .proj-thumb{aspect-ratio:16/10;background:linear-gradient(135deg,#1a1a17,#121210);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}

@@ -15,6 +15,7 @@ import CapstoneProject from "./components/CapstoneProject";
 import FootballManager from "./components/FootballManager";
 import AutomationCaseStudy from "./components/AutomationCaseStudy";
 import MystiqueSocial from "./components/MystiqueSocial";
+import MystiqueEmail from "./components/MystiqueEmail";
 
 function Home() {
   return (
@@ -41,6 +42,7 @@ export default function App() {
         <Route path="/football-manager" element={<FootballManager />} />
         <Route path="/automation/:slug" element={<AutomationCaseStudy />} />
         <Route path="/work/mystique-instagram" element={<MystiqueSocial />} />
+        <Route path="/work/mystique-email" element={<MystiqueEmail />} />
       </Routes>
     </Router>
     </MotionConfig>

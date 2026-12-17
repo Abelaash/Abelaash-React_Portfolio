@@ -95,7 +95,7 @@ export const skills = [
   { h: "AI Automation & CRM", list: ["Make.com", "Claude", "MCP", "HubSpot CRM", "GoHighLevel", "Webhooks & APIs"] },
   { h: "Development", list: ["React", "JavaScript", "HTML/CSS", "React Native", "Node", "Python", "Django", "ASP.NET", "PHP"] },
   { h: "Platforms / CMS", list: ["WordPress", "Shopify", "Elementor"] },
-  { h: "Design & Tools", list: ["Figma", "UI/UX design", "Canva", "VS Code", "Git", "AWS", "Docker", "Vercel"] },
+  { h: "Design & Tools", list: ["Figma", "UI/UX design", "Canva", "VS Code", "Git", "AWS", "Vercel"] },
 ];
 
 export const education = [

@@ -54,7 +54,7 @@ const MystiqueEmail = () => {
         your server."), so staff don't have to explain it.
       </p>
       <figure className="case-shot" style={{ maxWidth: 460 }}>
-        <img src={promo} alt="Mystique poster: Join the Mystique List, scan to sign up and get 10% off your next visit, with a QR code and a burger and fries photo" />
+        <img src={promo} alt="Mystique poster: Join the Mystique List, scan to sign up and get 10% off your next visit, with a QR code above a burger and fries" />
         <figcaption>"Join the Mystique List" poster, designed in Canva</figcaption>
       </figure>
 

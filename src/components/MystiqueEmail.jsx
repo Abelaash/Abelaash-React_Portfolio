@@ -39,11 +39,11 @@ const MystiqueEmail = () => {
 
       <h2>How it works</h2>
       <ol className="case-steps">
-        <li><strong>In the restaurant:</strong> a poster asks guests to scan a QR code and join the Mystique List for 10% off their next visit.</li>
-        <li><strong>On the website:</strong> the redesigned site has its own "Join the Mystique List" sign-up section, so online visitors can join too.</li>
-        <li><strong>Mailchimp:</strong> new sign-ups land in the Mystique audience in Mailchimp.</li>
-        <li><strong>Make.com:</strong> every hour, a scenario checks Mailchimp for new subscribers and sends each one a welcome email from Gmail with their 10% off.</li>
-        <li><strong>At the table:</strong> the guest shows the email to their server to use the discount, and from then on gets Mystique's emails about specials, events and holiday menus.</li>
+        <li><span><strong>In the restaurant:</strong> a poster asks guests to scan a QR code and join the Mystique List for 10% off their next visit.</span></li>
+        <li><span><strong>On the website:</strong> the redesigned site has its own "Join the Mystique List" sign-up section, so online visitors can join too.</span></li>
+        <li><span><strong>Mailchimp:</strong> new sign-ups land in the Mystique audience in Mailchimp.</span></li>
+        <li><span><strong>Make.com:</strong> every hour, a scenario checks Mailchimp for new subscribers and sends each one a welcome email from Gmail with their 10% off.</span></li>
+        <li><span><strong>At the table:</strong> the guest shows the email to their server to use the discount, and from then on gets Mystique's emails about specials, events and holiday menus.</span></li>
       </ol>
 
       <h2>1 · In-store poster (Canva)</h2>

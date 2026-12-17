@@ -91,11 +91,11 @@ export const experience = [
 ];
 
 export const skills = [
-  { h: "Marketing", list: ["Google Ads", "Meta Ads", "SEO", "Google Analytics (GA4)", "Google Search Console", "Google Tag Manager", "Campaign strategy", "Email", "Mailchimp"] },
-  { h: "AI Automation & CRM", list: ["Make.com", "AI workflows", "Prompt design", "HubSpot CRM", "GoHighLevel", "Webhooks & APIs"] },
-  { h: "Development", list: ["React", "JavaScript", "HTML/CSS", "Node", "Python", "Django", "PHP"] },
+  { h: "Marketing", list: ["Google Ads", "Meta Ads", "SEO", "Google Analytics (GA4)", "Google Search Console", "Google Tag Manager", "UTM tracking", "Campaign strategy", "Mailchimp", "Email automation"] },
+  { h: "AI Automation & CRM", list: ["Make.com", "Claude", "MCP", "HubSpot CRM", "GoHighLevel", "Webhooks & APIs"] },
+  { h: "Development", list: ["React", "JavaScript", "HTML/CSS", "React Native", "Node", "Python", "Django", "ASP.NET", "PHP"] },
   { h: "Platforms / CMS", list: ["WordPress", "Shopify", "Elementor"] },
-  { h: "Design & Tools", list: ["Figma", "Canva", "VS Code", "Git", "AWS", "Docker", "Vercel"] },
+  { h: "Design & Tools", list: ["Figma", "UI/UX design", "Canva", "VS Code", "Git", "AWS", "Docker", "Vercel"] },
 ];
 
 export const education = [

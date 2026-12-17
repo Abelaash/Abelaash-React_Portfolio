@@ -1,9 +1,3 @@
-import canopy from "../assets/canopy.png";
-import arktis from "../assets/arktis.png";
-import clearpath from "../assets/clearpath.png";
-import fjordkraft from "../assets/fjordkraft.png";
-import lys from "../assets/lys.png";
-import laurel from "../assets/laurel.png";
 import StopMarketing from "../assets/StopMarketing.png";
 import halalstreeteatz from "../assets/HalalStreeteatz.png";
 import mystiqueresto from "../assets/mystique.jpg";
@@ -74,18 +68,10 @@ export const work = [
   // ── Figma ──
   { n: "24", t: "Mystique Resto & Lounge — Website Redesign", y: "'26", cat: "Figma", desc: "Full website redesign for a Milton, ON restaurant & lounge: Home, Menu, Gallery and Visit pages, desktop and mobile.", tags: ["Figma", "Web", "UI/UX"], img: mystiqueFigma, link: "https://www.figma.com/design/37MeqRi0g1QgZwJXfy4zzM/Mystique-Resto---Lounge-%E2%80%93-Website", status: "live" },
   { n: "25", t: "HalalStreetEatz App", y: "'24", cat: "Figma", desc: "Web app mockup for a street-food brand.", tags: ["Figma", "Web"], img: halalstreeteatz, link: "https://www.figma.com/design/7LOnsYC3xL7m6Aotvbbb2A/HALALSTREETEATZ", status: "live" },
-
-  // ── Concept work — self-initiated, labelled as such ──
-  { n: "26", t: "Canopy Studio", y: "'26", cat: "Webflow", desc: "Self-initiated concept — sustainable architecture studio, Toronto.", tags: ["Webflow", "Brand"], img: canopy, link: null, status: "concept" },
-  { n: "27", t: "Arktis", y: "'26", cat: "Webflow", desc: "Self-initiated concept — Nordic cold-brew coffee brand.", tags: ["Webflow", "E-comm"], img: arktis, link: null, status: "concept" },
-  { n: "28", t: "The Laurel", y: "'26", cat: "Webflow", desc: "Self-initiated concept — culture & design editorial journal.", tags: ["Webflow", "Editorial"], img: laurel, link: null, status: "concept" },
-  { n: "29", t: "Lys", y: "'26", cat: "Webflow", desc: "Self-initiated concept — contemporary art exhibition site.", tags: ["Webflow", "Culture"], img: lys, link: null, status: "concept" },
-  { n: "30", t: "Nordvind Gear", y: "'26", cat: "Webflow", desc: "Self-initiated concept — outdoor gear brand.", tags: ["Webflow", "Brand"], img: fjordkraft, link: null, status: "concept" },
-  { n: "31", t: "Clearpath", y: "'26", cat: "Webflow", desc: "Self-initiated concept — AI productivity SaaS landing page.", tags: ["Webflow", "SaaS"], img: clearpath, link: null, status: "concept" },
 ];
 
 // Derived so a pill can never outlive its projects.
-const CATEGORY_ORDER = ["AI Automation", "Marketing", "Canva", "WordPress", "Dev", "Figma", "Webflow"];
+const CATEGORY_ORDER = ["AI Automation", "Marketing", "Canva", "WordPress", "Dev", "Figma"];
 // Subsection order inside a category (cards with `sub`).
 export const SUB_ORDER = ["Email Marketing", "Paid Ads"];
 
@@ -108,7 +94,7 @@ export const skills = [
   { h: "Marketing", list: ["Google Ads", "Meta Ads", "SEO", "GA4", "Google Tag Manager", "Campaign strategy", "Email"] },
   { h: "AI Automation & CRM", list: ["Make.com", "AI workflows", "Prompt design", "HubSpot CRM", "GoHighLevel", "Webhooks & APIs"] },
   { h: "Development", list: ["React", "JavaScript", "HTML/CSS", "Node", "Python", "Django", "PHP"] },
-  { h: "Platforms / CMS", list: ["Webflow", "WordPress", "Shopify", "Elementor"] },
+  { h: "Platforms / CMS", list: ["WordPress", "Shopify", "Elementor"] },
   { h: "Design & Tools", list: ["Figma", "Canva", "Git", "AWS", "Docker", "Vercel"] },
 ];
 

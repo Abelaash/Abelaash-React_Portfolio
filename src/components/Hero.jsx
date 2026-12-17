@@ -56,7 +56,7 @@ const Hero = () => {
           </p>
           <p className="mt-3.5 max-w-[420px] text-sm leading-relaxed text-[#9a958a]">
             Based in Brampton, ON (Greater Toronto Area) and open to agency roles: on-site,
-            hybrid or remote. React, Webflow and WordPress on the
+            hybrid or remote. React and WordPress on the
             build side; Google Ads, Meta Ads, SEO and GoHighLevel automation on the
             growth side.
           </p>

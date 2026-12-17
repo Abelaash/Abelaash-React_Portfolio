@@ -16,7 +16,7 @@ const About = () => (
         </div>
         <div>
           <p className="body-muted">
-            Currently a Digital Marketing Associate at <span className="strong">STOP Marketing Agency</span> and co-founder of <span className="strong">Poply Inc.</span> — building, shipping and growing client sites across WordPress, Webflow and Drupal.
+            Currently a Digital Marketing Associate at <span className="strong">STOP Marketing Agency</span> and co-founder of <span className="strong">Poply Inc.</span> — building, shipping and growing client sites across WordPress and Drupal.
           </p>
         </div>
       </Reveal>

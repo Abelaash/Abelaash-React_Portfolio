@@ -9,6 +9,7 @@ import staleDealAlert from "../assets/automation/stale-deal-alert.jpg";
 import staleDealPipeline from "../assets/automation/stale-deal-pipeline.jpg";
 import meetingNotesCrm from "../assets/automation/meeting-notes-crm.jpg";
 import utmBuilder from "../assets/automation/utm-builder.jpg";
+import mystiqueWelcome from "../assets/automation/mystique-welcome-email.png";
 
 /**
  * AI Automation case studies — one entry per Make.com scenario.
@@ -16,6 +17,24 @@ import utmBuilder from "../assets/automation/utm-builder.jpg";
  * through their `route` field, so keep the two in sync.
  */
 export const automations = {
+  "mystique-welcome-email": {
+    title: "Mystique Welcome Email (10% Off)",
+    sub: "Mailchimp → Gmail",
+    img: mystiqueWelcome,
+    imgAlt: "Make.com scenario 'Mystique – Welcome email (10% off)': Mailchimp Watch Subscribers, a filter, then Gmail Send an email, scheduled every hour and active",
+    lead: "Every guest who joins the Mystique List gets their 10% off by email automatically, whether they signed up from the in-store QR poster or the website.",
+    stack: ["Make.com", "Mailchimp", "Gmail"],
+    problem: "The sign-up offer only works if the discount actually arrives. Sending welcome emails by hand means someone at the restaurant has to check Mailchimp for new subscribers and reply to each one, and on a busy week that gets missed.",
+    trigger: "Every hour, Make checks the Mystique audience in Mailchimp for new subscribers.",
+    steps: [
+      "Mailchimp (Watch Subscribers) picks up everyone who joined the Mystique List since the last run.",
+      "A filter lets through only the subscribers who should get the welcome email.",
+      "Gmail sends each one the welcome email with their 10% off, to show to their server on their next visit.",
+    ],
+    result: "The scenario is live on an hourly schedule, so new subscribers get their welcome email within the hour without anyone at the restaurant doing anything. It is the last step of the Mystique email sign-up journey, which also includes the in-store poster and the website sign-up section.",
+    skills: ["Marketing automation", "Email marketing (welcome flow)", "Mailchimp", "Make.com scenarios and filters"],
+  },
+
   "utm-builder": {
     title: "AI UTM Link Builder",
     sub: "Clean tracking links",

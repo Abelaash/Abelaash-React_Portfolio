@@ -9,7 +9,7 @@ const ProjectCard = ({ p }) => {
     <>
       <div className="proj-thumb">
         {p.img ? <img src={p.img} alt={p.t} /> : <span className="ph">{p.t[0]}</span>}
-        <span className="proj-num">{p.n} — {p.sub || p.cat}</span>
+        <span className="proj-num">{p.sub || p.cat}</span>
       </div>
       <div className="proj-body">
         <div className="proj-top">

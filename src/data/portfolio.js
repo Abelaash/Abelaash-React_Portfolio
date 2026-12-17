@@ -14,7 +14,6 @@ import KaboomWings from "../assets/kaboomwings.jpg";
 import mystiqueSocial from "../assets/mystique-social.png";
 import mystiqueFigma from "../assets/mystique-figma.png";
 import mystiquePromo from "../assets/mystique-promo.png";
-import mystiqueWelcome from "../assets/automation/mystique-welcome-email.png";
 import { automations } from "./automations";
 
 // Uncomment once exported — CRA hard-fails the build on a missing asset.
@@ -39,7 +38,7 @@ export const work = [
   // Newest work first. Grid order and CATEGORY_ORDER (pill order) agree.
 
   // ── AI Automation — Make.com + AI, built Oct 2026 ──
-  { n: "01", t: "Mystique Welcome Email (10% Off)", y: "'26", cat: "AI Automation", desc: "Watches Mailchimp for new Mystique List subscribers every hour and sends each one a welcome email with their 10% off.", tags: ["Make.com", "Mailchimp", "Gmail"], img: mystiqueWelcome, link: null, status: "live" },
+  { n: "01", t: "Mystique Welcome Email (10% Off)", y: "'26", cat: "AI Automation", desc: "Watches Mailchimp for new Mystique List subscribers every hour and sends each one a welcome email with their 10% off.", tags: ["Make.com", "Mailchimp", "Gmail"], img: automations["mystique-welcome-email"].img, link: null, route: "/automation/mystique-welcome-email", status: "live" },
   { n: "02", t: "AI UTM Link Builder", y: "'26", cat: "AI Automation", desc: "Turns messy campaign details into clean, validated UTM tracking links that follow one naming plan.", tags: ["Make.com", "AI", "Analytics"], img: automations["utm-builder"].img, link: null, route: "/automation/utm-builder", status: "live" },
   { n: "03", t: "AI Meeting Notes to CRM", y: "'26", cat: "AI Automation", desc: "Turns rough sales-call notes into a HubSpot note, deal-stage update, next steps and a drafted follow-up email.", tags: ["Make.com", "AI", "HubSpot CRM"], img: automations["meeting-notes-crm"].img, link: null, route: "/automation/meeting-notes-crm", status: "live" },
   { n: "04", t: "AI Stale Deal Alert", y: "'26", cat: "AI Automation", desc: "Finds stalled HubSpot deals every morning, drafts a follow-up email and creates a prioritised task for each.", tags: ["Make.com", "AI", "HubSpot CRM"], img: automations["stale-deal-alert"].img, link: null, route: "/automation/stale-deal-alert", status: "live" },
